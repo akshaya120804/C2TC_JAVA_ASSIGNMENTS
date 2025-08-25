@@ -61,7 +61,7 @@ public class TicketBooking {
         this.extraDetails = "Wallet number: " + walletNumber;
     }
 
-    // 3. Credit card payment (simplified: only holder name + amount)
+    // 3. Credit card payment (simplified: only holder namqe + amount)
     public void makePayment(String holderName, double amount) {
         this.amountPaid = amount;
         this.paymentMethod = "Credit Card";
